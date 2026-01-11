@@ -9,6 +9,6 @@ PRODUCT_MAKEFILES := \
     $(LOCAL_DIR)/omni_M16.mk
 
 COMMON_LUNCH_CHOICES := \
-    omni_M16-user \
-    omni_M16-userdebug \
-    omni_M16-eng
+    omni_M16-ap2a-user \
+    omni_M16-ap2a-userdebug \
+    omni_M16-ap2a-eng
